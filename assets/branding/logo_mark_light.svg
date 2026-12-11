@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" role="img" aria-label="ProductLens">
+  <path d="M96 102c0-28 13-46 32-46s32 18 32 46" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M60 92c0-10 8-18 18-18h100c10 0 18 8 18 18l12 108c1 18-13 34-31 34H79c-18 0-32-16-31-34L60 92zm92 28a38 38 0 1 0 0 76 38 38 0 0 0 0-76z"/>
+  <circle cx="152" cy="158" r="30" fill="none" stroke="#67E8F9" stroke-width="10"/>
+  <path d="M176 182l36 36" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+</svg>
