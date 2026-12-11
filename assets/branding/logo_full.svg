@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256" fill="none" role="img" aria-label="ProductLens">
+  <defs>
+    <linearGradient id="fullBag" x1="40" y1="24" x2="220" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82FF"/>
+      <stop offset="0.45" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="fullRing" x1="108" y1="112" x2="204" y2="208" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8FBFF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(12,8) scale(0.93)">
+    <path d="M96 102c0-28 13-46 32-46s32 18 32 46" stroke="url(#fullBag)" stroke-width="14" stroke-linecap="round"/>
+    <path fill="url(#fullBag)" fill-rule="evenodd" d="M60 92c0-10 8-18 18-18h100c10 0 18 8 18 18l12 108c1 18-13 34-31 34H79c-18 0-32-16-31-34L60 92zm92 28a38 38 0 1 0 0 76 38 38 0 0 0 0-76z"/>
+    <circle cx="152" cy="158" r="30" fill="none" stroke="url(#fullRing)" stroke-width="10"/>
+    <path d="M176 182l36 36" stroke="url(#fullBag)" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <text x="268" y="148" fill="#0B1B33" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="92" font-weight="800">Product</text>
+  <text x="638" y="148" fill="#2F6BFF" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="92" font-weight="800">Lens</text>
+  <text x="272" y="198" fill="#64748B" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="1.4">Discover. Compare. Buy Smart.</text>
+</svg>

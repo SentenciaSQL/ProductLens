@@ -1,0 +1,22 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - lib/app/localization/generated/**
+  errors:
+    # Flutter 3.50 deprecates package:flutter/material.dart in favor of
+    # material_ui. ProductLens keeps Material 3 via flutter/material.dart so
+    # the project stays compatible with Flutter >=3.8.0 <4.0.0.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_locals: true
+    prefer_single_quotes: true
+    require_trailing_commas: true

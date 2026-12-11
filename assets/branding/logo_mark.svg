@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" role="img" aria-label="ProductLens">
+  <defs>
+    <linearGradient id="plBag" x1="40" y1="24" x2="220" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82FF"/>
+      <stop offset="0.45" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="plRing" x1="108" y1="112" x2="204" y2="208" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8FBFF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <path d="M96 102c0-28 13-46 32-46s32 18 32 46" stroke="url(#plBag)" stroke-width="14" stroke-linecap="round"/>
+  <path fill="url(#plBag)" fill-rule="evenodd" d="M60 92c0-10 8-18 18-18h100c10 0 18 8 18 18l12 108c1 18-13 34-31 34H79c-18 0-32-16-31-34L60 92zm92 28a38 38 0 1 0 0 76 38 38 0 0 0 0-76z"/>
+  <circle cx="152" cy="158" r="30" fill="none" stroke="url(#plRing)" stroke-width="10"/>
+  <path d="M176 182l36 36" stroke="url(#plBag)" stroke-width="14" stroke-linecap="round"/>
+</svg>
